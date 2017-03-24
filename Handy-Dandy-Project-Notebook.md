@@ -1,1 +1,1 @@
-Fill out here where we left off.
+In terms of non-main scholia, we have edited up through folio 272r.
